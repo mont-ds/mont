@@ -1,0 +1,39 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build
+dist
+build
+coverage
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.turbo
+
+# Storybook
+storybook-static
+
+# Expo / React Native
+.expo
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+
+# Generated token test output
+packages/tokens/tests/output/

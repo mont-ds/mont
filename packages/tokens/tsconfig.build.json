@@ -1,0 +1,11 @@
+{
+  "extends": "../../tools/config/typescript/base.json",
+  "compilerOptions": {
+    "declaration": true,
+    "emitDeclarationOnly": false,
+    "outDir": "dist/react-native",
+    "rootDir": "dist/react-native",
+    "noEmit": false
+  },
+  "include": ["dist/react-native/tokens.ts"]
+}

@@ -1,0 +1,12 @@
+{
+  "test": {
+    "blue": {
+      "$type": "color",
+      "$value": "#2563EB"
+    },
+    "primary": {
+      "$type": "color",
+      "$value": "{test.blue}"
+    }
+  }
+}

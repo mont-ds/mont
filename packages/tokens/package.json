@@ -1,0 +1,22 @@
+{
+  "name": "@mont/tokens",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./css": "./dist/css/tokens.css",
+    "./react-native": {
+      "types": "./dist/react-native/tokens.d.ts",
+      "import": "./dist/react-native/tokens.js"
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "clean": "rm -rf dist",
+    "build:test": "style-dictionary build --config style-dictionary.test.config.js && tsc --declaration --emitDeclarationOnly --outDir tests/output/react-native/types tests/output/react-native/tokens.ts && tsc --target ES2022 --module ESNext --moduleResolution Bundler --skipLibCheck --outDir tests/output/react-native tests/output/react-native/tokens.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "style-dictionary": "^5.8.0"
+  }
+}

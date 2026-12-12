@@ -1,0 +1,4 @@
+{
+  "extends": "../../tools/config/typescript/node.json",
+  "include": ["tsup.config.ts"]
+}

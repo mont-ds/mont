@@ -1,0 +1,9 @@
+node_modules
+dist
+coverage
+.pnpm-store
+.turbo
+storybook-static
+**/tests/output/
+playwright-report
+test-results
